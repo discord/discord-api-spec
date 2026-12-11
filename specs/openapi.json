@@ -23835,10 +23835,6 @@
         "type": "string",
         "oneOf": [
           {
-            "title": "BATTLENET",
-            "const": "battlenet"
-          },
-          {
             "title": "BLUESKY",
             "const": "bluesky"
           },
@@ -23875,10 +23871,6 @@
             "const": "mastodon"
           },
           {
-            "title": "LEAGUE_OF_LEGENDS",
-            "const": "leagueoflegends"
-          },
-          {
             "title": "PAYPAL",
             "const": "paypal"
           },
@@ -23889,10 +23881,6 @@
           {
             "title": "REDDIT",
             "const": "reddit"
-          },
-          {
-            "title": "RIOT_GAMES",
-            "const": "riotgames"
           },
           {
             "title": "ROBLOX",
