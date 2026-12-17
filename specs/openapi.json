@@ -17516,6 +17516,9 @@
                   "$ref": "#/components/schemas/MentionableSelectComponentForMessageRequest"
                 },
                 {
+                  "$ref": "#/components/schemas/OverflowMenuComponentForMessageRequest"
+                },
+                {
                   "$ref": "#/components/schemas/RoleSelectComponentForMessageRequest"
                 },
                 {
@@ -17603,6 +17606,9 @@
                 },
                 {
                   "$ref": "#/components/schemas/MentionableSelectComponentResponse"
+                },
+                {
+                  "$ref": "#/components/schemas/OverflowMenuComponentResponse"
                 },
                 {
                   "$ref": "#/components/schemas/RoleSelectComponentResponse"
@@ -22178,6 +22184,9 @@
                   "$ref": "#/components/schemas/ActionRowComponentForMessageRequest"
                 },
                 {
+                  "$ref": "#/components/schemas/CollapsibleComponentForMessageRequest"
+                },
+                {
                   "$ref": "#/components/schemas/ContainerComponentForMessageRequest"
                 },
                 {
@@ -22444,6 +22453,9 @@
               "oneOf": [
                 {
                   "$ref": "#/components/schemas/ActionRowComponentResponse"
+                },
+                {
+                  "$ref": "#/components/schemas/CollapsibleComponentResponse"
                 },
                 {
                   "$ref": "#/components/schemas/ContainerComponentResponse"
@@ -23702,6 +23714,158 @@
           "value"
         ]
       },
+      "CollapsibleComponentForMessageRequest": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "integer",
+            "enum": [
+              24
+            ],
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/MessageComponentTypes"
+              }
+            ],
+            "format": "int32"
+          },
+          "id": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0,
+            "format": "int32"
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CollapsibleItemRequest"
+            },
+            "minItems": 1,
+            "maxItems": 10
+          }
+        },
+        "required": [
+          "type",
+          "items"
+        ]
+      },
+      "CollapsibleComponentResponse": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "required": [
+          "id"
+        ]
+      },
+      "CollapsibleItemRequest": {
+        "type": "object",
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "description": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "expanded": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "components": {
+            "type": "array",
+            "items": {
+              "oneOf": [
+                {
+                  "$ref": "#/components/schemas/ActionRowComponentForMessageRequest"
+                },
+                {
+                  "$ref": "#/components/schemas/FileComponentForMessageRequest"
+                },
+                {
+                  "$ref": "#/components/schemas/MediaGalleryComponentForMessageRequest"
+                },
+                {
+                  "$ref": "#/components/schemas/SectionComponentForMessageRequest"
+                },
+                {
+                  "$ref": "#/components/schemas/SeparatorComponentForMessageRequest"
+                },
+                {
+                  "$ref": "#/components/schemas/TextDisplayComponentForMessageRequest"
+                }
+              ]
+            },
+            "minItems": 1,
+            "maxItems": 40
+          }
+        },
+        "required": [
+          "label",
+          "components"
+        ]
+      },
+      "ColorPickerComponentForModalRequest": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "integer",
+            "enum": [
+              28
+            ],
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/MessageComponentTypes"
+              }
+            ],
+            "format": "int32"
+          },
+          "id": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0,
+            "format": "int32"
+          },
+          "custom_id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "required": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "default": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 16777215
+          }
+        },
+        "required": [
+          "type",
+          "custom_id"
+        ]
+      },
       "CommandPermissionResponse": {
         "type": "object",
         "properties": {
@@ -24040,6 +24204,9 @@
                   "$ref": "#/components/schemas/ActionRowComponentForMessageRequest"
                 },
                 {
+                  "$ref": "#/components/schemas/CollapsibleComponentForMessageRequest"
+                },
+                {
                   "$ref": "#/components/schemas/FileComponentForMessageRequest"
                 },
                 {
@@ -24103,6 +24270,9 @@
               "oneOf": [
                 {
                   "$ref": "#/components/schemas/ActionRowComponentResponse"
+                },
+                {
+                  "$ref": "#/components/schemas/CollapsibleComponentResponse"
                 },
                 {
                   "$ref": "#/components/schemas/FileComponentResponse"
@@ -30250,6 +30420,9 @@
                   "$ref": "#/components/schemas/ActionRowComponentForMessageRequest"
                 },
                 {
+                  "$ref": "#/components/schemas/CollapsibleComponentForMessageRequest"
+                },
+                {
                   "$ref": "#/components/schemas/ContainerComponentForMessageRequest"
                 },
                 {
@@ -30344,6 +30517,9 @@
               "oneOf": [
                 {
                   "$ref": "#/components/schemas/ActionRowComponentForMessageRequest"
+                },
+                {
+                  "$ref": "#/components/schemas/CollapsibleComponentForMessageRequest"
                 },
                 {
                   "$ref": "#/components/schemas/ContainerComponentForMessageRequest"
@@ -30476,6 +30652,9 @@
                   "$ref": "#/components/schemas/ActionRowComponentForMessageRequest"
                 },
                 {
+                  "$ref": "#/components/schemas/CollapsibleComponentForMessageRequest"
+                },
+                {
                   "$ref": "#/components/schemas/ContainerComponentForMessageRequest"
                 },
                 {
@@ -30554,6 +30733,9 @@
               "oneOf": [
                 {
                   "$ref": "#/components/schemas/ActionRowComponentForMessageRequest"
+                },
+                {
+                  "$ref": "#/components/schemas/CollapsibleComponentForMessageRequest"
                 },
                 {
                   "$ref": "#/components/schemas/ContainerComponentForMessageRequest"
@@ -31683,6 +31865,9 @@
               },
               {
                 "$ref": "#/components/schemas/CheckboxGroupComponentForModalRequest"
+              },
+              {
+                "$ref": "#/components/schemas/ColorPickerComponentForModalRequest"
               },
               {
                 "$ref": "#/components/schemas/FileUploadComponentForModalRequest"
@@ -32879,6 +33064,108 @@
           "max_values"
         ]
       },
+      "MenuActionItemComponentForMessageRequest": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "integer",
+            "enum": [
+              26
+            ],
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/MessageComponentTypes"
+              }
+            ],
+            "format": "int32"
+          },
+          "id": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0,
+            "format": "int32"
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "custom_id": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 512,
+            "format": "uri"
+          },
+          "style": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/components/schemas/MenuActionItemStyleTypes"
+              }
+            ]
+          },
+          "disabled": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "description": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1,
+            "maxLength": 100
+          },
+          "emoji": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/components/schemas/ComponentEmojiForRequest"
+              }
+            ]
+          }
+        },
+        "required": [
+          "type",
+          "label"
+        ]
+      },
+      "MenuActionItemStyleTypes": {
+        "type": "integer",
+        "oneOf": [
+          {
+            "title": "DEFAULT",
+            "const": 1
+          },
+          {
+            "title": "DANGER",
+            "const": 2
+          },
+          {
+            "title": "LINK",
+            "const": 3
+          }
+        ],
+        "format": "int32"
+      },
       "MessageActivityResponse": {
         "type": "object",
         "properties": {
@@ -33278,6 +33565,26 @@
             "title": "CHECKBOX",
             "description": "Checkbox component",
             "const": 23
+          },
+          {
+            "title": "COLLAPSIBLE",
+            "description": "Collapsible component",
+            "const": 24
+          },
+          {
+            "title": "OVERFLOW_MENU",
+            "description": "Overflow menu component",
+            "const": 25
+          },
+          {
+            "title": "MENU_ACTION_ITEM",
+            "description": "Menu action item component",
+            "const": 26
+          },
+          {
+            "title": "COLOR_PICKER",
+            "description": "Color picker component",
+            "const": 28
           }
         ],
         "format": "int32"
@@ -33331,6 +33638,9 @@
               "oneOf": [
                 {
                   "$ref": "#/components/schemas/ActionRowComponentForMessageRequest"
+                },
+                {
+                  "$ref": "#/components/schemas/CollapsibleComponentForMessageRequest"
                 },
                 {
                   "$ref": "#/components/schemas/ContainerComponentForMessageRequest"
@@ -33487,6 +33797,9 @@
               "oneOf": [
                 {
                   "$ref": "#/components/schemas/ActionRowComponentForMessageRequest"
+                },
+                {
+                  "$ref": "#/components/schemas/CollapsibleComponentForMessageRequest"
                 },
                 {
                   "$ref": "#/components/schemas/ContainerComponentForMessageRequest"
@@ -34021,6 +34334,9 @@
               "oneOf": [
                 {
                   "$ref": "#/components/schemas/ActionRowComponentResponse"
+                },
+                {
+                  "$ref": "#/components/schemas/CollapsibleComponentResponse"
                 },
                 {
                   "$ref": "#/components/schemas/ContainerComponentResponse"
@@ -34582,6 +34898,9 @@
               "oneOf": [
                 {
                   "$ref": "#/components/schemas/ActionRowComponentResponse"
+                },
+                {
+                  "$ref": "#/components/schemas/CollapsibleComponentResponse"
                 },
                 {
                   "$ref": "#/components/schemas/ContainerComponentResponse"
@@ -35408,6 +35727,79 @@
           }
         ],
         "format": "int32"
+      },
+      "OverflowMenuComponentForMessageRequest": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "integer",
+            "enum": [
+              25
+            ],
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/MessageComponentTypes"
+              }
+            ],
+            "format": "int32"
+          },
+          "id": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0,
+            "format": "int32"
+          },
+          "groups": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/OverflowMenuGroupRequest"
+            },
+            "minItems": 1,
+            "maxItems": 8
+          }
+        },
+        "required": [
+          "type",
+          "groups"
+        ]
+      },
+      "OverflowMenuComponentResponse": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "required": [
+          "id"
+        ]
+      },
+      "OverflowMenuGroupRequest": {
+        "type": "object",
+        "properties": {
+          "label": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "components": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/MenuActionItemComponentForMessageRequest"
+            },
+            "minItems": 1,
+            "maxItems": 8
+          }
+        },
+        "required": [
+          "components"
+        ]
       },
       "ParagraphFormFieldResponse": {
         "type": "object",
@@ -37880,6 +38272,9 @@
                   "$ref": "#/components/schemas/ActionRowComponentForMessageRequest"
                 },
                 {
+                  "$ref": "#/components/schemas/CollapsibleComponentForMessageRequest"
+                },
+                {
                   "$ref": "#/components/schemas/ContainerComponentForMessageRequest"
                 },
                 {
@@ -38288,6 +38683,9 @@
                   "$ref": "#/components/schemas/ActionRowComponentResponse"
                 },
                 {
+                  "$ref": "#/components/schemas/CollapsibleComponentResponse"
+                },
+                {
                   "$ref": "#/components/schemas/ContainerComponentResponse"
                 },
                 {
@@ -38551,6 +38949,9 @@
                 "$ref": "#/components/schemas/ButtonComponentForMessageRequest"
               },
               {
+                "$ref": "#/components/schemas/OverflowMenuComponentForMessageRequest"
+              },
+              {
                 "$ref": "#/components/schemas/ThumbnailComponentForMessageRequest"
               }
             ]
@@ -38591,6 +38992,9 @@
             "oneOf": [
               {
                 "$ref": "#/components/schemas/ButtonComponentResponse"
+              },
+              {
+                "$ref": "#/components/schemas/OverflowMenuComponentResponse"
               },
               {
                 "$ref": "#/components/schemas/ThumbnailComponentResponse"
@@ -40810,6 +41214,16 @@
               "null"
             ]
           },
+          "size": {
+            "oneOf": [
+              {
+                "type": "null"
+              },
+              {
+                "$ref": "#/components/schemas/ThumbnailComponentSizes"
+              }
+            ]
+          },
           "media": {
             "$ref": "#/components/schemas/UnfurledMediaRequest"
           }
@@ -40858,6 +41272,37 @@
           "description",
           "spoiler"
         ]
+      },
+      "ThumbnailComponentSizes": {
+        "type": "integer",
+        "oneOf": [
+          {
+            "title": "LARGE_RESPONSIVE",
+            "description": "Large on wide layouts, medium on phones. Default",
+            "const": 0
+          },
+          {
+            "title": "LARGE",
+            "description": "Large on every layout",
+            "const": 1
+          },
+          {
+            "title": "MEDIUM_RESPONSIVE",
+            "description": "Medium on wide layouts, small on phones",
+            "const": 2
+          },
+          {
+            "title": "MEDIUM",
+            "description": "Medium on every layout",
+            "const": 3
+          },
+          {
+            "title": "SMALL",
+            "description": "Small on every layout",
+            "const": 4
+          }
+        ],
+        "format": "int32"
       },
       "TypingIndicatorResponse": {
         "type": "object",
