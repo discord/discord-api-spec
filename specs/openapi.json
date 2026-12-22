@@ -20925,9 +20925,6 @@
           "conjure_project_id": {
             "$ref": "#/components/schemas/SnowflakeType"
           },
-          "vibegrations_project_id": {
-            "$ref": "#/components/schemas/SnowflakeType"
-          },
           "bot": {
             "$ref": "#/components/schemas/UserResponse"
           },
@@ -22288,9 +22285,6 @@
             "type": "string"
           },
           "conjure_project_id": {
-            "$ref": "#/components/schemas/SnowflakeType"
-          },
-          "vibegrations_project_id": {
             "$ref": "#/components/schemas/SnowflakeType"
           },
           "bot": {
@@ -30843,9 +30837,6 @@
           "conjure_project_id": {
             "$ref": "#/components/schemas/SnowflakeType"
           },
-          "vibegrations_project_id": {
-            "$ref": "#/components/schemas/SnowflakeType"
-          },
           "bot": {
             "$ref": "#/components/schemas/UserResponse"
           }
@@ -31195,9 +31186,6 @@
             "type": "string"
           },
           "conjure_project_id": {
-            "$ref": "#/components/schemas/SnowflakeType"
-          },
-          "vibegrations_project_id": {
             "$ref": "#/components/schemas/SnowflakeType"
           },
           "bot": {
@@ -36435,9 +36423,6 @@
             "type": "string"
           },
           "conjure_project_id": {
-            "$ref": "#/components/schemas/SnowflakeType"
-          },
-          "vibegrations_project_id": {
             "$ref": "#/components/schemas/SnowflakeType"
           },
           "bot": {
