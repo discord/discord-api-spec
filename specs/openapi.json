@@ -20922,17 +20922,17 @@
           "flags_new": {
             "type": "string"
           },
-          "bot": {
-            "$ref": "#/components/schemas/UserResponse"
-          },
-          "slug": {
-            "type": "string"
-          },
           "conjure_project_id": {
             "$ref": "#/components/schemas/SnowflakeType"
           },
           "vibegrations_project_id": {
             "$ref": "#/components/schemas/SnowflakeType"
+          },
+          "bot": {
+            "$ref": "#/components/schemas/UserResponse"
+          },
+          "slug": {
+            "type": "string"
           },
           "guild_id": {
             "$ref": "#/components/schemas/SnowflakeType"
@@ -22286,6 +22286,12 @@
           },
           "flags_new": {
             "type": "string"
+          },
+          "conjure_project_id": {
+            "$ref": "#/components/schemas/SnowflakeType"
+          },
+          "vibegrations_project_id": {
+            "$ref": "#/components/schemas/SnowflakeType"
           },
           "bot": {
             "$ref": "#/components/schemas/UserResponse"
@@ -30834,6 +30840,12 @@
           "flags_new": {
             "type": "string"
           },
+          "conjure_project_id": {
+            "$ref": "#/components/schemas/SnowflakeType"
+          },
+          "vibegrations_project_id": {
+            "$ref": "#/components/schemas/SnowflakeType"
+          },
           "bot": {
             "$ref": "#/components/schemas/UserResponse"
           }
@@ -31182,17 +31194,17 @@
           "flags_new": {
             "type": "string"
           },
-          "bot": {
-            "$ref": "#/components/schemas/UserResponse"
-          },
-          "slug": {
-            "type": "string"
-          },
           "conjure_project_id": {
             "$ref": "#/components/schemas/SnowflakeType"
           },
           "vibegrations_project_id": {
             "$ref": "#/components/schemas/SnowflakeType"
+          },
+          "bot": {
+            "$ref": "#/components/schemas/UserResponse"
+          },
+          "slug": {
+            "type": "string"
           },
           "guild_id": {
             "$ref": "#/components/schemas/SnowflakeType"
@@ -36422,17 +36434,17 @@
           "flags_new": {
             "type": "string"
           },
-          "bot": {
-            "$ref": "#/components/schemas/UserResponse"
-          },
-          "slug": {
-            "type": "string"
-          },
           "conjure_project_id": {
             "$ref": "#/components/schemas/SnowflakeType"
           },
           "vibegrations_project_id": {
             "$ref": "#/components/schemas/SnowflakeType"
+          },
+          "bot": {
+            "$ref": "#/components/schemas/UserResponse"
+          },
+          "slug": {
+            "type": "string"
           },
           "guild_id": {
             "$ref": "#/components/schemas/SnowflakeType"
